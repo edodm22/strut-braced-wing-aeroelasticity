@@ -75,7 +75,7 @@ static/static_aeroelasticity.m   divergence, aileron effectiveness and reversal,
 dynamic/main.m                   input data and sequence of the dynamic analyses
 dynamic/StrutBracedWing.m        class with the matrices and the analysis methods
 dynamic/plot_*.m                 one plotting function per analysis
-docs/                            figures used in this page
+docs/                            figures used in this page and submitted reports
 ```
 
 ## Limitations
@@ -89,5 +89,12 @@ docs/                            figures used in this page
 ## Context
 
 Individual coursework for Structural Dynamics and Aeroelasticity, academic year 2025/2026. The course provided the problem statement and the parameter values; the model and all the code are by Edoardo De Marchi.
+
+The submitted reports are available for the [static](docs/report_static.pdf) and [dynamic](docs/report_dynamic.pdf) studies. Where they differ from this page, this page is correct. In particular:
+
+- the 26° strut angle is the first whole degree that meets the target, not an optimum;
+- torsion, the reversal pressure and the root bending moment are not converged;
+- divergence does not always precede aileron reversal: with the strut at the leading edge, the $N$ = 1 model gives no divergence, so reversal comes first;
+- the power spectral density plot does not validate the variance from the Lyapunov equation.
 
 Released under the [MIT License](LICENSE).
