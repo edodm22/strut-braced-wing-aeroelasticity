@@ -4,7 +4,7 @@ MATLAB model that computes how the chordwise attachment of a strut changes the d
 
 ![Flutter and divergence speed against strut position](docs/flutter_vs_strut_position.png)
 
-*Flutter speed (blue) and divergence speed (red, dashed) against the strut attachment $x_B$, measured from the elastic axis and positive towards the trailing edge. The shaded area is the stable range. Flutter drops from 70 m/s with the strut at the leading edge to 39.6 m/s at $x_B$ of about 0.08 m. The blue curve jumps near $x_B$ = 0.27 m: beyond it the first flutter found is at about 111 m/s, above the divergence speed, so divergence occurs first.*
+*Flutter speed (blue) and divergence speed (red, dashed) against the strut attachment $`x_B`$, measured from the elastic axis and positive towards the trailing edge. The shaded area is the stable range. Flutter drops from 70 m/s with the strut at the leading edge to 39.6 m/s at $`x_B`$ of about 0.08 m. The blue curve jumps near $`x_B`$ = 0.27 m: beyond it the first flutter found is at about 111 m/s, above the divergence speed, so divergence occurs first.*
 
 ## Problem
 
@@ -49,7 +49,7 @@ With the strut at 15° and $x_B$ = -0.1 m, the dynamic model reaches flutter at 
 
 ![Wing deflection and twist with and without the strut](docs/wing_deflection.png)
 
-*Deflection (top) and twist (bottom) along the span for 10° of aileron at 3898 Pa, $N$ = 1, strut at $x_B$ = -0.1 m. The strut reduces tip deflection from 0.451 to 0.068 m and tip twist from 1.42° to 0.35°. With $N$ = 1 these values are underestimated.*
+*Deflection (top) and twist (bottom) along the span for 10° of aileron at 3898 Pa, $`N`$ = 1, strut at $`x_B`$ = -0.1 m. The strut reduces tip deflection from 0.451 to 0.068 m and tip twist from 1.42° to 0.35°. With $`N`$ = 1 these values are underestimated.*
 
 ![Root bending moment after a step gust](docs/gust_step_response.png)
 
