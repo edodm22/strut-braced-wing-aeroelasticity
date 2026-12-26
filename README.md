@@ -80,10 +80,10 @@ docs/                            figures used in this page
 
 ## Limitations
 
-- **Torsion is not converged.** Its frequency change is 8.6e-4 at $N$ = 4 but rises to 1.3e-2 at $N$ = 5 and is 4.5e-3 at $N$ = 6. The bending change is not monotonic either. The code keeps the first $N$ below the tolerance, so the dynamic results carry this error.
+- **Torsion is not converged.** Its frequency change is 8.6e-4 at $N$ = 4 but rises to 1.3e-2 at $N$ = 5 and is 4.5e-3 at $N$ = 6. The bending change is not monotonic either. The assignment asks for the smallest $N$ below the tolerance, so the dynamic results carry this error.
 - **Several static results are indicative.** Divergence against $x_B$, aileron effectiveness, reversal and the deformed shapes use $N$ = 1. At $x_B$ = -0.1 m this overestimates the divergence pressure by 21 % compared with $N$ = 10. That figure applies to divergence only: the reversal pressure is not converged and its error is much larger.
 - **The root bending moment is not converged.** It is recovered from the root curvature, changes with the number of shape functions and, even with the functions used here, does not satisfy global equilibrium accurately. The gust moments are therefore indicative. This also affects the white-noise variance.
-- **Aerodynamics are quasi-steady**, without wake or apparent-mass effects. The incidence due to wing motion is evaluated at the aerodynamic centre instead of the three-quarter chord point, and the flutter speeds depend on this choice.
+- **Aerodynamics are quasi-steady**, as set by the assignment, without wake or apparent-mass effects. The incidence due to wing motion is evaluated at the aerodynamic centre instead of the three-quarter chord point, and the flutter speeds depend on this choice.
 - **Structure:** there is no structural damping, and strut buckling and strut loads are not checked.
 
 ## Context
